@@ -11,10 +11,10 @@ import { HeroScrollBackground } from '@/components/hero-scroll-background';
 
 export function HeroSection() {
   return (
-    <section className="relative pt-28 sm:pt-32 lg:pt-36 pb-14 sm:pb-20 lg:pb-24 overflow-hidden">
+    <section className="relative isolate pt-28 sm:pt-32 lg:pt-36 pb-14 sm:pb-20 lg:pb-24 overflow-hidden">
       <HeroScrollBackground />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Centered Editorial Header */}
         <div className="max-w-3xl mx-auto text-center space-y-6">
