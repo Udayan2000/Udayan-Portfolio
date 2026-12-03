@@ -75,7 +75,7 @@ export function HeroScrollBackground() {
         />
       </div>
 
-      {/* 2. Architectural Blueprint Grid + Micro Dot Matrix (Parallax plane) */}
+      {/* 2. Architectural Blueprint Grid (Parallax plane, clean lines without dense dots) */}
       <div
         className="absolute -inset-y-24 inset-x-0 will-change-transform"
         style={{
@@ -87,13 +87,6 @@ export function HeroScrollBackground() {
           style={{
             maskImage: 'radial-gradient(ellipse 88% 72% at 50% 35%, black 30%, transparent 100%)',
             WebkitMaskImage: 'radial-gradient(ellipse 88% 72% at 50% 35%, black 30%, transparent 100%)',
-          }}
-        />
-        <div
-          className="absolute inset-0 bg-[radial-gradient(#06b6d4_1.2px,transparent_1.2px)] [background-size:28px_28px] opacity-[0.18] dark:opacity-[0.22]"
-          style={{
-            maskImage: 'radial-gradient(ellipse 78% 64% at 50% 35%, black 25%, transparent 100%)',
-            WebkitMaskImage: 'radial-gradient(ellipse 78% 64% at 50% 35%, black 25%, transparent 100%)',
           }}
         />
       </div>

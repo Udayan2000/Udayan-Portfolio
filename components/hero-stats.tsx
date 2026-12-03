@@ -45,19 +45,19 @@ export function HeroStats() {
   const [activeIdx, setActiveIdx] = useState<number | null>(null);
 
   return (
-    <div className="select-none">
+    <div className="select-none max-w-5xl mx-auto">
       <div className="rounded-[6px] border border-zinc-200 dark:border-zinc-800 bg-white/85 dark:bg-[#11141a]/90 backdrop-blur-md overflow-hidden">
 
         {/* Top Bar */}
-        <div className="px-4 sm:px-6 py-3 bg-zinc-50/80 dark:bg-zinc-900/70 border-b border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between gap-3">
+        <div className="px-4 py-2 bg-zinc-50/80 dark:bg-zinc-900/70 border-b border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-500" />
-            <span className="text-[11px] font-mono font-bold tracking-wider uppercase text-zinc-700 dark:text-zinc-300">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+            <span className="text-[10px] font-mono font-bold tracking-wider uppercase text-zinc-700 dark:text-zinc-300">
               Verified Freelance Track Record
             </span>
           </div>
 
-          <span className="text-[11px] font-medium text-[#0891b2] dark:text-[#22d3ee]">
+          <span className="text-[10px] font-medium text-[#0891b2] dark:text-[#22d3ee]">
             Direct Developer Hire
           </span>
         </div>
@@ -71,7 +71,7 @@ export function HeroStats() {
                 key={metric.id}
                 onMouseEnter={() => setActiveIdx(idx)}
                 onMouseLeave={() => setActiveIdx(null)}
-                className={`relative p-4 sm:p-5 lg:p-6 transition-colors duration-200 ${
+                className={`relative p-3.5 sm:p-4 transition-colors duration-200 ${
                   isHovered
                     ? 'bg-zinc-50/90 dark:bg-zinc-900/60'
                     : 'bg-transparent'
@@ -87,16 +87,16 @@ export function HeroStats() {
                 />
 
                 <div className="flex items-start justify-between gap-2">
-                  <span className="text-2xl sm:text-3xl font-black tracking-tight text-gradient-cyan leading-none">
+                  <span className="text-xl sm:text-2xl font-black tracking-tight text-gradient-cyan leading-none">
                     {metric.value}
                   </span>
-                  <span className="text-[10px] font-mono font-medium px-2 py-0.5 rounded-[4px] bg-zinc-100 dark:bg-zinc-800/80 text-zinc-600 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-700/70 whitespace-nowrap">
+                  <span className="text-[10px] font-mono font-medium px-1.5 py-0.5 rounded-[4px] bg-zinc-100 dark:bg-zinc-800/80 text-zinc-600 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-700/70 whitespace-nowrap">
                     {metric.badge}
                   </span>
                 </div>
 
-                <div className="mt-3 space-y-0.5">
-                  <div className="text-xs sm:text-sm font-bold text-zinc-900 dark:text-zinc-100">
+                <div className="mt-2 space-y-0.5">
+                  <div className="text-xs font-bold text-zinc-900 dark:text-zinc-100">
                     {metric.label}
                   </div>
                   <div className="text-[11px] text-zinc-500 dark:text-zinc-400">
@@ -109,11 +109,11 @@ export function HeroStats() {
         </div>
 
         {/* Bottom Guarantee Strip */}
-        <div className="px-4 sm:px-6 py-2.5 bg-zinc-50/80 dark:bg-zinc-900/60 border-t border-zinc-200/80 dark:border-zinc-800/80 flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-500 dark:text-zinc-400">
+        <div className="px-4 py-2 bg-zinc-50/80 dark:bg-zinc-900/60 border-t border-zinc-200/80 dark:border-zinc-800/80 flex flex-wrap items-center justify-between gap-2 text-[10px] sm:text-[11px] text-zinc-500 dark:text-zinc-400">
           <span>
             Sub-second page loads · Clean maintainable code · Transparent weekly updates
           </span>
-          <span className="font-mono text-[11px] text-zinc-700 dark:text-zinc-300 font-semibold">
+          <span className="font-mono text-[10px] sm:text-[11px] text-zinc-700 dark:text-zinc-300 font-semibold">
             Guaranteed On-Time Delivery
           </span>
         </div>
