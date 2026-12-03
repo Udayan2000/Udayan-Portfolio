@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from 'react';
-import { SparklesIcon, CheckCircleIcon } from '@/components/ui/icons';
 
 interface MetricItem {
   id: string;
@@ -9,7 +8,6 @@ interface MetricItem {
   label: string;
   subtext: string;
   badge: string;
-  highlightColor?: string;
 }
 
 const METRICS: MetricItem[] = [
@@ -47,33 +45,25 @@ export function HeroStats() {
   const [activeIdx, setActiveIdx] = useState<number | null>(null);
 
   return (
-    <div className="pt-4 select-none">
-      {/* Matte Realistic Container - Zero Box Shadow, Crisp Borders */}
-      <div className="rounded-[4px] border border-zinc-200 dark:border-zinc-800 bg-white/70 dark:bg-zinc-900/70 backdrop-blur-md p-3.5 sm:p-4 transition-all duration-300">
-        
-        {/* Top Trust Header: Live Pulsing Beacon for Eye Contact */}
-        <div className="flex items-center justify-between pb-3 border-b border-zinc-200/80 dark:border-zinc-800/80">
+    <div className="select-none">
+      <div className="rounded-[6px] border border-zinc-200 dark:border-zinc-800 bg-white/85 dark:bg-[#11141a]/90 backdrop-blur-md overflow-hidden">
+
+        {/* Top Bar */}
+        <div className="px-4 sm:px-6 py-3 bg-zinc-50/80 dark:bg-zinc-900/70 border-b border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
-            </span>
-            <span className="text-[11px] font-mono font-bold tracking-tight text-zinc-900 dark:text-zinc-100 flex items-center gap-1.5">
-              VERIFIED FREELANCE TRACK RECORD
-              <span className="text-[#06b6d4] font-sans font-semibold text-[10px] hidden sm:inline">• Q1/Q2 Active</span>
+            <span className="w-2 h-2 rounded-full bg-emerald-500" />
+            <span className="text-[11px] font-mono font-bold tracking-wider uppercase text-zinc-700 dark:text-zinc-300">
+              Verified Freelance Track Record
             </span>
           </div>
 
-          <div className="flex items-center gap-1.5 text-[11px] font-mono">
-            <span className="px-2 py-0.5 rounded-[4px] bg-[#06b6d4]/10 text-[#06b6d4] font-bold border border-[#06b6d4]/20 hidden xs:inline-flex items-center gap-1">
-              <span>Direct Developer Hire</span>
-              <span className="text-emerald-500">✓</span>
-            </span>
-          </div>
+          <span className="text-[11px] font-medium text-[#0891b2] dark:text-[#22d3ee]">
+            Direct Developer Hire
+          </span>
         </div>
 
-        {/* 4 Interactive Columns with Micro-Animations & Eye-Contact Hover Dynamics */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-3">
+        {/* 4 Architectural KPI Columns */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-zinc-200/80 dark:divide-zinc-800/80">
           {METRICS.map((metric, idx) => {
             const isHovered = activeIdx === idx;
             return (
@@ -81,62 +71,49 @@ export function HeroStats() {
                 key={metric.id}
                 onMouseEnter={() => setActiveIdx(idx)}
                 onMouseLeave={() => setActiveIdx(null)}
-                className={`relative p-2.5 sm:p-3 rounded-[4px] border transition-all duration-300 cursor-pointer flex flex-col justify-between ${
+                className={`relative p-4 sm:p-5 lg:p-6 transition-colors duration-200 ${
                   isHovered
-                    ? 'bg-zinc-50 dark:bg-zinc-800/90 border-[#06b6d4] -translate-y-0.5'
-                    : 'bg-zinc-50/50 dark:bg-zinc-900/50 border-zinc-200/60 dark:border-zinc-800/60 hover:border-zinc-300 dark:hover:border-zinc-700'
+                    ? 'bg-zinc-50/90 dark:bg-zinc-900/60'
+                    : 'bg-transparent'
+                } ${idx % 2 === 1 ? 'border-l border-zinc-200/80 dark:border-zinc-800/80 lg:border-l-0' : ''} ${
+                  idx >= 2 ? 'border-t border-zinc-200/80 dark:border-zinc-800/80 lg:border-t-0' : ''
                 }`}
               >
-                {/* Top Value with Cyan Gradient & Scale Animation */}
-                <div>
-                  <div className="flex items-baseline justify-between">
-                    <span className="text-2xl sm:text-[28px] font-black tracking-tight text-gradient-cyan block leading-none transition-transform duration-300">
-                      {metric.value}
-                    </span>
-                    {/* Dynamic Active Micro-Indicator */}
-                    <span
-                      className={`w-1.5 h-1.5 rounded-full transition-all duration-300 ${
-                        isHovered ? 'bg-[#06b6d4] scale-125' : 'bg-transparent'
-                      }`}
-                    />
-                  </div>
+                {/* Top accent bar on hover */}
+                <div
+                  className={`absolute inset-x-0 top-0 h-[2px] bg-[#06b6d4] transition-opacity duration-200 ${
+                    isHovered ? 'opacity-100' : 'opacity-0'
+                  }`}
+                />
 
-                  {/* Primary Label */}
-                  <span className="text-xs sm:text-[12.5px] font-bold text-zinc-900 dark:text-zinc-100 block mt-1.5 leading-snug">
-                    {metric.label}
+                <div className="flex items-start justify-between gap-2">
+                  <span className="text-2xl sm:text-3xl font-black tracking-tight text-gradient-cyan leading-none">
+                    {metric.value}
                   </span>
-
-                  {/* Subtext */}
-                  <span className="text-[10px] text-zinc-500 dark:text-zinc-400 block mt-0.5 font-medium">
-                    {metric.subtext}
+                  <span className="text-[10px] font-mono font-medium px-2 py-0.5 rounded-[4px] bg-zinc-100 dark:bg-zinc-800/80 text-zinc-600 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-700/70 whitespace-nowrap">
+                    {metric.badge}
                   </span>
                 </div>
 
-                {/* Bottom Trust Badge Pill */}
-                <div className="mt-2.5 pt-2 border-t border-zinc-200/60 dark:border-zinc-800/60 flex items-center justify-between">
-                  <span
-                    className={`text-[9.5px] font-mono font-bold px-1.5 py-0.5 rounded-[3px] transition-colors duration-300 ${
-                      isHovered
-                        ? 'bg-[#06b6d4]/15 text-[#06b6d4]'
-                        : 'bg-zinc-200/60 dark:bg-zinc-800/60 text-zinc-600 dark:text-zinc-400'
-                    }`}
-                  >
-                    {metric.badge}
-                  </span>
-                  <span className="text-[10px] text-emerald-500 font-bold">✓</span>
+                <div className="mt-3 space-y-0.5">
+                  <div className="text-xs sm:text-sm font-bold text-zinc-900 dark:text-zinc-100">
+                    {metric.label}
+                  </div>
+                  <div className="text-[11px] text-zinc-500 dark:text-zinc-400">
+                    {metric.subtext}
+                  </div>
                 </div>
               </div>
             );
           })}
         </div>
 
-        {/* Bottom Micro-Guarantee Bar */}
-        <div className="mt-3 pt-2 border-t border-zinc-200/60 dark:border-zinc-800/60 flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-500">
-          <div className="flex items-center gap-1.5 font-medium">
-            <span className="text-[#06b6d4]">⚡</span>
-            <span>Sub-second page loads • Clean maintainable code • Transparent weekly updates</span>
-          </div>
-          <span className="font-mono text-[10px] text-zinc-600 dark:text-zinc-400 font-semibold">
+        {/* Bottom Guarantee Strip */}
+        <div className="px-4 sm:px-6 py-2.5 bg-zinc-50/80 dark:bg-zinc-900/60 border-t border-zinc-200/80 dark:border-zinc-800/80 flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-500 dark:text-zinc-400">
+          <span>
+            Sub-second page loads · Clean maintainable code · Transparent weekly updates
+          </span>
+          <span className="font-mono text-[11px] text-zinc-700 dark:text-zinc-300 font-semibold">
             Guaranteed On-Time Delivery
           </span>
         </div>
