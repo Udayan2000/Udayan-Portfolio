@@ -2,19 +2,20 @@ import { Project, Experience, Service, Testimonial, SkillCategory, ProfileDossie
 
 export const PERSONAL_INFO = {
   name: "Udayan Ghosh",
-  title: "Freelance Web Developer & Full-Stack Solutions Engineer",
-  experienceYears: "4+",
-  tagline: "Engineering High-Performing Business Websites, Custom WordPress Solutions & Modern Full-Stack Web Applications",
-  bio: "Freelance web developer with 4+ years of experience building fast, modern business websites, custom WordPress solutions, and full-stack web applications that drive real results. I handle projects end-to-end with clean code, high speed, and on-time delivery.",
-  location: "Remote / Worldwide (UTC+5:30 with US/EU timezone overlap)",
-  email: "Udayan.ghosh.dev@gmail.com",
+  title: "Web Developer | Full-Stack Development | Frontend & Backend | WordPress",
+  experienceYears: "3+",
+  tagline: "Building Responsive Business Websites, Pixel-Perfect Figma-to-HTML Interfaces & Full-Stack Web Applications",
+  bio: "Versatile Web Developer with professional experience in website development, responsive web design, and frontend implementation. Skilled in HTML5, CSS3, JavaScript, Bootstrap, React.js, and Next.js with backend knowledge of Node.js, PHP, and Laravel.",
+  location: "Kolkata, West Bengal, India (Remote / Worldwide)",
+  email: "ghosh.udayan2000@gmail.com",
+  phone: "+91 81016 58121 / +91 89459 38993",
   availability: "Available for Freelance & Contract based Projects",
   hourlyRate: "$65 - $95 / hr",
   contractType: "Hourly, Milestone-based, or Monthly Retainer",
   github: "https://github.com",
-  linkedin: "https://linkedin.com",
+  linkedin: "https://www.linkedin.com/in/udayan-ghosh-b55687380",
   stats: [
-    { label: "Years Experience", value: "4+" },
+    { label: "Years Experience", value: "3+" },
     { label: "Delivered Projects", value: "38+" },
     { label: "Client Satisfaction", value: "100%" },
     { label: "Avg. Lighthouse Score", value: "98+" },
@@ -159,304 +160,178 @@ export const SERVICES: Service[] = [
 ];
 
 export const PROJECTS: Project[] = [
-  // 1. Website Development
   {
-    id: "project-1",
-    title: "ApexStudio Digital & Creative Platform",
-    tagline: "High-converting corporate agency website built for brand authority & client inquiries",
-    description: "Designed and engineered an ultra-fast modern business website for a digital creative agency. Focused on smooth animations, easy navigation, and turning visitors into qualified project leads.",
-    category: "Website Development",
-    features: [
-      "Custom responsive layout tailored for mobile, tablet, and desktop",
-      "Interactive lead-capture contact forms with instant email notifications",
-      "Full on-page SEO setup for top search engine ranking"
-    ],
-    outcome: "Delivered on schedule in 2 weeks • 100% positive client review • Sub-second page load times",
-    liveUrl: "https://example.com/apex-studio",
-    featured: true,
-    role: "Lead Web Developer & Consultant",
-    year: "2024"
-  },
-  {
-    id: "project-2",
-    title: "Helios Commercial Clean Energy Portal",
-    tagline: "Clean energy commercial website with interactive solar savings calculator & consultation booking",
-    description: "Architected a professional, easy-to-navigate business portal for a solar energy provider, helping homeowners and businesses calculate their solar savings and book consultations directly.",
-    category: "Website Development",
-    features: [
-      "Interactive solar savings calculator that gives visitors instant cost estimates",
-      "Simple consultation booking system connected directly to sales calendar",
-      "Clean, accessible layout explaining solar packages in plain language"
-    ],
-    outcome: "Over 3x increase in qualified consultation bookings • 100% mobile-friendly • Zero technical bugs",
-    liveUrl: "https://example.com/helios-solar",
-    featured: true,
-    role: "Full-Stack Web Engineer",
-    year: "2024"
-  },
-
-  // 2. Ecommerce Website
-  {
-    id: "project-3",
-    title: "HyperCommerce Headless Storefront",
-    tagline: "Ultra-fast online store engineered for high sales, smooth checkout & effortless shopping",
-    description: "Constructed a high-converting e-commerce storefront for a modern retail brand, providing lightning-fast product browsing and an effortless checkout experience.",
+    id: "project-fortier",
+    title: "Fortier Healthcare Pvt. Ltd",
+    tagline: "Responsive pharmaceutical e-commerce platform with dynamic catalog & admin management",
+    description: "Developed a professional, responsive pharmaceutical e-commerce website for Fortier Healthcare Pvt. Ltd. Implemented dynamic product listings, categories, search, filtering, and product detail pages, along with shopping cart, customer authentication, registration, and a dynamic admin panel to manage products, banners, and website sections.",
     category: "Ecommerce Website",
+    techStack: ["HTML", "CSS", "Laravel"],
     features: [
-      "Instant product search and filtering across extensive inventory catalog",
-      "Streamlined slide-out cart drawer with fast one-click checkout",
-      "Automated order confirmation emails and live package tracking updates"
+      "Dynamic product listings, category structure, search, filtering & product detail pages",
+      "Integrated shopping cart, customer authentication, registration & informational pages",
+      "Responsive UI optimized for desktop, tablet, and mobile devices",
+      "Dynamic admin panel to manage products, banners, website sections & content"
     ],
-    outcome: "+142% boost in mobile customer orders • Zero checkout drop-offs • Instant page transitions",
-    liveUrl: "https://example.com/hyper-commerce",
+    outcome: "Live production pharmaceutical e-commerce storefront with end-to-end catalog & content administration",
+    liveUrl: "https://fortierhealthcarepvtltd.com/",
     featured: true,
-    role: "Headless E-Commerce Specialist",
-    year: "2024"
+    role: "Full-Stack Web Developer",
+    year: "2025"
   },
   {
-    id: "project-4",
-    title: "Kinetic Luxe Direct-to-Consumer Store",
-    tagline: "Bespoke fashion boutique website with smooth visual merchandising and automated payments",
-    description: "Developed a premium direct-to-consumer apparel store featuring dynamic product displays, secure credit card and digital wallet payments, and automatic tax calculations.",
-    category: "Ecommerce Website",
-    features: [
-      "High-resolution product lookbooks with smooth zoom and color selection",
-      "Secure payment processing supporting cards, Apple Pay, and Google Pay",
-      "Automated customer account dashboard for order history and returns"
-    ],
-    outcome: "Handled over $1.2M in annual sales without a hitch • 4.9/5 customer satisfaction score",
-    liveUrl: "https://example.com/kinetic-luxe",
-    featured: true,
-    role: "Full-Stack E-Commerce Developer",
-    year: "2024"
-  },
-
-  // 3. Wordpress
-  {
-    id: "project-5",
-    title: "RealHomes MLS Modern Real Estate Portal",
-    tagline: "Custom real estate website with live property listings, map search & easy team updates",
-    description: "Created a bespoke WordPress website for a real estate agency that automatically syncs with MLS listings, allows clients to search properties by area, and gives the team an easy dashboard to edit content.",
-    category: "Wordpress",
-    features: [
-      "Automated real estate property search by neighborhood, price, and property type",
-      "Easy-to-use admin dashboard so the client's team can add listings with zero coding",
-      "Direct WhatsApp and phone call triggers for immediate agent inquiries"
-    ],
-    outcome: "Manages 8,500+ active property listings smoothly • Fast loading speed • Zero reliance on clunky builders",
-    liveUrl: "https://example.com/realhomes-mls",
-    featured: true,
-    role: "Senior WordPress Architect",
-    year: "2024"
-  },
-  {
-    id: "project-6",
-    title: "OmniPublish Media & Editorial Network",
-    tagline: "High-traffic digital publication website with smooth reading experience & editorial tools",
-    description: "Engineered an online publishing and magazine platform for a media group, designed to handle large spikes in readership while keeping articles clean, fast, and easy to read.",
-    category: "Wordpress",
-    features: [
-      "Distraction-free reading experience with clean typography and fast image loading",
-      "Custom editorial article builder for writers to publish articles in minutes",
-      "Robust caching and security protection against heavy traffic surges"
-    ],
-    outcome: "Effortlessly handles 500,000+ monthly readers • 99.9% uptime • Fast editorial workflow",
-    liveUrl: "https://example.com/omnipublish",
-    featured: true,
-    role: "Lead WordPress Developer",
-    year: "2023"
-  },
-
-  // 4. App Development
-  {
-    id: "project-7",
-    title: "Zenith Telehealth & Booking Web App",
-    tagline: "Interactive patient care & appointment scheduling app that works like a mobile app",
-    description: "Developed an easy-to-use healthcare application that patients can open on any browser or install on their phone like a native app, enabling easy doctor appointments and secure messaging.",
+    id: "project-attendance",
+    title: "Attendance System",
+    tagline: "Role-based employee attendance tracking platform with check-in/out & reporting dashboard",
+    description: "Developed a responsive and user-friendly Attendance Management System to streamline employee attendance tracking and management. Implemented employee registration, login, role-based access for administrators and employees, daily check-in/check-out tracking, date-wise filtering, attendance history, and an admin dashboard to generate reports.",
     category: "App Development",
+    techStack: ["Next.js", "Tailwind CSS", "Laravel"],
     features: [
-      "Installable on iPhone and Android directly from the browser without app stores",
-      "Simple patient booking calendar with automated SMS and email reminders",
-      "Secure real-time chat between patients and clinic staff"
+      "Employee registration, login & role-based access control for admins and staff",
+      "Daily attendance marking, check-in/check-out tracking & record management",
+      "Attendance reports, date-wise filtering & complete employee attendance history",
+      "Admin dashboard to manage employee records, monitor attendance & generate reports"
     ],
-    outcome: "25,000+ successful appointments booked • Loved by both elderly patients and clinic staff",
-    liveUrl: "https://example.com/zenith-health",
+    outcome: "Streamlined daily employee attendance tracking and automated reporting across teams",
     featured: true,
-    role: "Lead App Developer",
+    role: "Full-Stack Developer",
+    year: "2025"
+  },
+  {
+    id: "project-deshvidesh",
+    title: "Deshvidesh Immigration",
+    tagline: "Canadian immigration consultancy platform with consultation booking & service guides",
+    description: "Developed a professional, responsive website for DeshVidesh Immigration, an Ontario-based consultancy providing Canadian immigration and visa services (Express Entry, Permanent Residency, Student Visas, Work Permits, LMIA, and Citizenship). Integrated consultation booking, contact forms, appointment scheduling, client testimonials, and immigration blogs.",
+    category: "Website Development",
+    techStack: ["React.js", "Bootstrap 5", "CSS"],
+    features: [
+      "Dedicated service pages covering Express Entry, PR, Student Visas, Work Permits, LMIA & Citizenship",
+      "Consultation booking, contact forms & appointment scheduling workflows",
+      "Informative company profile, client testimonials & immigration blog pages",
+      "Responsive navigation and dynamic content layout across desktop, tablet & mobile"
+    ],
+    outcome: "Live Ontario-based consultancy web platform built for clear client guidance & consultation inquiries",
+    liveUrl: "https://deshvidesh.ca/",
+    featured: true,
+    role: "Frontend / Web Developer",
     year: "2024"
   },
   {
-    id: "project-8",
-    title: "OmniTask Productivity & Workflow PWA",
-    tagline: "Fast, reliable task management web app that works smoothly even without internet",
-    description: "Built an intuitive daily planner and task organizer for remote teams and freelancers. Works offline and syncs automatically the moment an internet connection is restored.",
-    category: "App Development",
+    id: "project-zyven",
+    title: "Zyven Solution Private Limited",
+    tagline: "Responsive corporate web presence crafted with clean semantic HTML & CSS",
+    description: "Designed and implemented a responsive business website for Zyven Solution Private Limited using clean HTML and CSS. Built structured service and informational sections with consistent styling, cross-device layout responsiveness, and intuitive navigation.",
+    category: "Website Development",
+    techStack: ["HTML", "CSS"],
     features: [
-      "Full offline functionality — create and check off tasks anywhere, anytime",
-      "Automatic cloud synchronization across desktop, tablet, and mobile",
-      "Clean, uncluttered interface designed to keep daily work organized"
+      "Clean semantic HTML5 markup and structured CSS3 styling",
+      "Responsive layout optimization across desktop, tablet & mobile viewports",
+      "Clear service presentation and accessible navigation architecture"
     ],
-    outcome: "15,000+ active users • Rated 4.9/5 on Product Hunt • Zero data loss incidents",
-    liveUrl: "https://example.com/omnitask-pwa",
+    outcome: "Live production corporate website deployed with fast static asset delivery",
+    liveUrl: "https://zyvensolutions.com/",
     featured: true,
-    role: "Full-Stack PWA Engineer",
-    year: "2023"
-  },
-
-  // 5. Product
-  {
-    id: "project-9",
-    title: "NexusPulse AI Analytics Platform",
-    tagline: "All-in-one customer insights and business dashboard with automated subscription billing",
-    description: "Built a complete web software product from the ground up for a SaaS startup. Features live data charts, user account management, and automated monthly subscription plans.",
-    category: "Product",
-    features: [
-      "Interactive visual charts that make complex business data easy to understand",
-      "Secure user sign-up, passwordless login, and team role permissions",
-      "Automated monthly and annual subscription billing with invoice downloads"
-    ],
-    outcome: "Scaled to 12,000+ daily active users • 99.98% platform reliability • Startup successfully launched",
-    liveUrl: "https://example.com/nexus-pulse",
-    featured: true,
-    role: "Founding Product Engineer & Architect",
+    role: "Web Designer & HTML Developer",
     year: "2024"
-  },
-  {
-    id: "project-10",
-    title: "CloudVault Financial Portfolio Core",
-    tagline: "Secure wealth management and investment simulator with bank-grade security",
-    description: "Engineered an investment simulation web application that helps clients model their savings goals, simulate asset allocations, and track their financial milestones safely.",
-    category: "Product",
-    features: [
-      "Interactive retirement and investment calculator with clear visual graphs",
-      "Bank-level data encryption to keep client financial details 100% private",
-      "Automated alerts when investment balances drift away from chosen targets"
-    ],
-    outcome: "Processed over $8.5M in managed portfolio simulations • Zero security vulnerabilities",
-    liveUrl: "https://example.com/cloudvault",
-    featured: true,
-    role: "Full-Stack Product Contractor",
-    year: "2023"
-  },
-
-  // 6. Agentic AI
-  {
-    id: "project-11",
-    title: "Synapse Autonomous Multi-Agent Orchestrator",
-    tagline: "Smart AI automation system that handles repetitive emails, invoices & customer inquiries",
-    description: "Engineered an intelligent AI helper system that automatically reads incoming customer emails and vendor invoices, organizes the data, and updates business spreadsheets without manual effort.",
-    category: "Agentic AI",
-    features: [
-      "Reads and extracts key info from invoices and receipts automatically",
-      "Drafts accurate, polite customer support replies for team review",
-      "Synchronizes customer records and spreadsheets automatically behind the scenes"
-    ],
-    outcome: "Saves client team 25+ hours of manual data entry every week • 92% reduction in paperwork",
-    liveUrl: "https://example.com/synapse-agents",
-    featured: true,
-    role: "AI Solutions Engineer & Architect",
-    year: "2024"
-  },
-  {
-    id: "project-12",
-    title: "TaskFlow Visual Agent Pipeline Editor",
-    tagline: "Visual drag-and-drop workflow tool to connect business apps and automate daily tasks",
-    description: "Created an easy-to-use visual editor where teams can connect their favorite apps (like email, CRM, and forms) with AI steps to run automatic notifications and daily reports.",
-    category: "Agentic AI",
-    features: [
-      "Drag-and-drop visual flowchart interface — no coding needed to set up automations",
-      "Automatic error recovery if a connected service is temporarily down",
-      "Real-time activity log showing every task completed successfully"
-    ],
-    outcome: "3.2M+ automated tasks processed each month • 65% time saved for client operations",
-    liveUrl: "https://example.com/taskflow-agents",
-    featured: true,
-    role: "Lead AI Product Engineer",
-    year: "2023"
   }
 ];
 
 export const EXPERIENCES: Experience[] = [
   {
-    id: "exp-1",
-    role: "Frontend Developer",
-    location: "Bengaluru, India",
-    period: "September 2022 - November 2024 (2 yr 2 mo)",
-    type: "Full-time",
-    description: "Developed modern responsive user interfaces, accessible design system components, and state management pipelines for enterprise clients.",
-    highlights: [
-      "Built comprehensive UI component library conforming to WCAG 2.1 AA accessibility guidelines.",
-      "Collaborated with UX teams to translate Figma wireframes into pixel-perfect React layouts.",
-      "Decreased production bundle size by 42% through lazy loading and tree-shaking optimizations."
-    ],
-    technologies: ["JavaScript ES6+", "React", "Redux Toolkit", "SCSS", "Webpack", "REST APIs"]
-  },
-
-  {
-    id: "exp-1",
-    role: "Senior Full-Stack Freelance Consultant",
-    // company: "Independent Freelance Practice",
-    location: "Global Remote",
-    period: "November 2024 - November 2026 (1+ yrs)",
+    id: "exp-freelance",
+    role: "Freelance Web Developer",
+    company: "Independent Freelance",
+    location: "Remote / Kolkata, India",
+    period: "November 2026 – Present",
     type: "Freelance",
-    description: "Partnering directly with founders, CTOs, and digital agencies across US, UK, and APAC to design, construct, and deploy high-performance web products, MVPs, and cloud APIs.",
+    description: "Delivering custom business websites, e-commerce storefronts, and full-stack web applications for clients using Next.js, Tailwind CSS, Laravel, and WordPress.",
     highlights: [
-      "Delivered 22+ custom web applications on time and within client budget constraints.",
-      "Achieved average 98+ Google Lighthouse scores across all production deployments.",
-      "Spearheaded database migrations and server cost reductions averaging 35% per client.",
-      "Provided transparent asynchronous reporting, daily staging builds, and complete documentation."
+      "Developing responsive, fast-loading frontend interfaces and web apps using Next.js and Tailwind CSS.",
+      "Building dynamic backend systems, e-commerce features, and admin dashboards with Laravel.",
+      "Creating and maintaining custom WordPress websites tailored to client requirements."
     ],
-    technologies: ["Next.js", "React 19", "TypeScript", "Tailwind CSS", "Node.js", "PostgreSQL", "AWS", "Docker"]
+    technologies: ["Next.js", "Tailwind CSS", "Laravel", "WordPress", "HTML5", "CSS3", "JavaScript (ES6+)"]
   },
-
   {
-    id: "exp-2",
-    role: "Full-Stack Software Engineer (Contract)",
-    // company: "Apex Digital Solutions",
-    location: "Remote",
-    period: "November 2025 - Present (11 mos)",
-    type: "Contract",
-    description: "Engineered scalable client-facing web portals and REST microservices for high-growth SaaS clients in fintech and logistics.",
+    id: "exp-klizo",
+    role: "Frontend Developer",
+    company: "Klizo Solutions",
+    location: "Kolkata, West Bengal, India",
+    period: "November 2025 – Present",
+    type: "Full-time",
+    description: "Working in a professional web development environment focused on modern frontend development, website implementation, and full-stack integration.",
     highlights: [
-      "Refactored legacy monolith into modular Next.js frontend with decoupled Express backend.",
-      "Reduced time-to-first-byte (TTFB) from 1.4s to 180ms using intelligent Redis cache headers.",
-      "Mentored junior developers and instituted automated PR code review standards."
+      "Working in a professional web development environment building modern frontend interfaces and websites.",
+      "Developing responsive UI implementations with Next.js, Tailwind CSS, HTML5, CSS3, and JavaScript (ES6+).",
+      "Building and maintaining WordPress sites alongside Node.js backend integrations."
     ],
-    technologies: ["React", "TypeScript", "Express.js", "MongoDB", "Redis", "Jest", "GitLab CI"]
+    technologies: ["HTML5", "CSS3", "JavaScript (ES6+)", "Next.js", "Tailwind CSS", "WordPress", "Node.js", "Responsive Web Design"]
   },
-
+  {
+    id: "exp-nuuqe",
+    role: "Web Designer / HTML Developer",
+    company: "Nuuqe Systems Pvt. Ltd.",
+    location: "Kolkata, West Bengal, India",
+    period: "November 2024 – November 2025",
+    type: "Full-time",
+    description: "Converted Figma designs into responsive, pixel-perfect web interfaces using HTML, CSS, JavaScript, and Bootstrap.",
+    highlights: [
+      "Converted Figma designs into responsive and pixel-perfect web interfaces.",
+      "Developed website layouts using HTML, CSS, JavaScript, and Bootstrap.",
+      "Implemented responsive layouts for desktop, tablet, and mobile devices.",
+      "Worked on website styling, layout consistency, and UI implementation.",
+      "Translated design requirements into functional web interfaces."
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript (ES6+)", "Bootstrap", "Figma", "Figma-to-HTML", "Responsive Design"]
+  },
+  {
+    id: "exp-webhibe",
+    role: "HTML Developer",
+    company: "Webhibe Technologies",
+    location: "Kolkata, West Bengal, India",
+    period: "June 2023 – October 2024",
+    type: "Full-time",
+    description: "Developed and maintained responsive website interfaces and functional UI components using HTML, CSS, and Bootstrap.",
+    highlights: [
+      "Developed and maintained website interfaces using HTML and CSS.",
+      "Implemented responsive website layouts and worked with Bootstrap.",
+      "Converted design requirements into functional website components.",
+      "Contributed to website development and UI implementation."
+    ],
+    technologies: ["HTML5", "CSS3", "Bootstrap", "Responsive Design", "UI Implementation"]
+  }
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    category: "Frontend & UI Engineering",
+    category: "Frontend Development",
     skills: [
-      { name: "React 19 / 18", level: 98, years: "4 yrs", featured: true },
-      { name: "Next.js (App Router, Turbopack)", level: 96, years: "4 yrs", featured: true },
-      { name: "TypeScript", level: 95, years: "4 yrs", featured: true },
-      { name: "Tailwind CSS v4 & Styling", level: 98, years: "4 yrs", featured: true },
-      { name: "HTML5 / Semantic Web / WCAG", level: 99, years: "4+ yrs" },
-      { name: "State Management (Zustand, TanStack Query)", level: 92, years: "3 yrs" },
+      { name: "HTML5 & Semantic Markup", level: 98, years: "3+ yrs", featured: true },
+      { name: "CSS3 & Responsive Web Design", level: 96, years: "3+ yrs", featured: true },
+      { name: "Bootstrap 3/4/5 & Tailwind CSS", level: 95, years: "3+ yrs", featured: true },
+      { name: "JavaScript (ES6+)", level: 90, years: "3+ yrs", featured: true },
+      { name: "React.js (Intermediate)", level: 85, years: "2+ yrs", featured: true },
+      { name: "Next.js", level: 84, years: "2 yrs", featured: true },
     ]
   },
   {
-    category: "Backend & Systems",
+    category: "Backend & CMS Development",
     skills: [
-      { name: "Node.js & Express / NestJS", level: 92, years: "4 yrs", featured: true },
-      { name: "PostgreSQL & Prisma ORM", level: 90, years: "3+ yrs", featured: true },
-      { name: "RESTful & GraphQL API Architecture", level: 94, years: "4 yrs", featured: true },
-      { name: "Redis Caching & In-Memory Stores", level: 88, years: "3 yrs" },
-      { name: "Python / FastAPI", level: 82, years: "2 yrs" },
+      { name: "Node.js & Express.js", level: 82, years: "2 yrs", featured: true },
+      { name: "PHP & Laravel (Intermediate)", level: 84, years: "2 yrs", featured: true },
+      { name: "WordPress Development", level: 88, years: "2+ yrs", featured: true },
+      { name: "API Integration", level: 86, years: "2+ yrs" },
+      { name: "Website Maintenance & Troubleshooting", level: 92, years: "3+ yrs" },
     ]
   },
   {
-    category: "DevOps & Cloud Architecture",
+    category: "UI/UX Design & Development Tools",
     skills: [
-      { name: "Docker & Containerization", level: 88, years: "3 yrs", featured: true },
-      { name: "AWS (S3, CloudFront, Lambda, EC2)", level: 85, years: "3 yrs" },
-      { name: "Vercel / Supabase / Neon Serverless", level: 95, years: "3+ yrs", featured: true },
-      { name: "CI/CD Pipelines (GitHub Actions)", level: 90, years: "3 yrs" },
-      { name: "Performance Profiling & Web Vitals", level: 97, years: "4 yrs", featured: true }
+      { name: "Figma & Figma-to-HTML", level: 95, years: "3+ yrs", featured: true },
+      { name: "Pixel-Perfect Design Implementation", level: 96, years: "3+ yrs", featured: true },
+      { name: "Adobe Photoshop", level: 84, years: "2+ yrs" },
+      { name: "Git & GitHub", level: 88, years: "3+ yrs", featured: true },
+      { name: "Visual Studio Code, npm & Firebase", level: 90, years: "3+ yrs" },
     ]
   }
 ];
@@ -479,7 +354,7 @@ export const TESTIMONIALS: Testimonial[] = [
     company: "FinMatrix Global (London, UK)",
     avatarText: "ER",
     rating: 5,
-    text: "Working with Udayan was a breath of fresh air. Deep technical fluency in React 19 and PostgreSQL, proactive communication, and zero micromanagement required. He delivered ahead of our release milestone.",
+    text: "Working with Udayan was a breath of fresh air. Deep technical fluency in React and backend systems, proactive communication, and zero micromanagement required. He delivered ahead of our release milestone.",
     projectWorkedOn: "Fintech Dashboard Refactor"
   },
   {
@@ -496,49 +371,72 @@ export const TESTIMONIALS: Testimonial[] = [
 
 export const PROFILE_DOSSIER: ProfileDossier = {
   fullName: "Udayan Ghosh",
-  headline: "Freelance Web Developer | Business Websites & Web Applications | End-to-End Project Management",
-  location: "Kolkata, India • Remote Worldwide",
-  email: "Udayan.ghosh.dev@gmail.com",
-  phone: "+91 98765 43210",
-  linkedin: "https://linkedin.com/in/Udayan-ghosh-dev",
-  github: "https://github.com/Udayan-ghosh",
-  website: "https://portfolio-Udayanghosh.dev",
-  summary: "Results-driven Full-Stack Engineer with 4+ years of hands-on experience building high-scale web products, resilient backend architectures, and production-grade software solutions for startups, scaleups, and enterprises globally. Specialized in Next.js App Router, React 19, TypeScript, PostgreSQL, Laravel, Custom WordPress Sites, Wix Studio, Shopify, and Building AI Agents. Recognized for exceptional engineering velocity, meticulous attention to UI/UX micro-interactions, clean maintainable codebases, and strong autonomous ownership from conception through production delivery.",
+  headline: "Web Developer | Full-Stack Development | Frontend & Backend | WordPress",
+  location: "Kolkata, West Bengal, India",
+  email: "ghosh.udayan2000@gmail.com",
+  phone: "+91 81016 58121 | +91 89459 38993",
+  linkedin: "https://www.linkedin.com/in/udayan-ghosh-b55687380",
+  github: "https://github.com",
+  website: "https://fortierhealthcarepvtltd.com",
+  summary: "Versatile Web Developer with professional experience in website development, responsive web design, and frontend implementation. Skilled in HTML5, CSS3, JavaScript, Bootstrap, React.js, and Next.js with additional knowledge of backend development using Node.js, PHP, and Laravel. Experienced in converting Figma designs into responsive, user-friendly web interfaces and familiar with WordPress development, website maintenance, and project coordination. Focused on building functional, scalable, and user-friendly web solutions.",
   connections: "500+ connections",
   openToWork: true,
   education: [
     {
-      degree: "B.Sc (B.Tech) in Computer Science & Engineering",
-      institution: "University of Calcutta, Bangabasi c ollege • B.Sc. in Computer Science ",
-      period: "2019 - 2022",
-      details: "First Class with Distinction. Focused on Distributed Systems, Algorithms, Database Management Systems, and Software Engineering."
+      degree: "Bachelor of Science (B.Sc.) in Computer Science",
+      institution: "University of Calcutta",
+      period: "2023",
+      details: "Graduated with a Bachelor of Science in Computer Science, covering frontend and backend web development concepts, database-driven applications, and software workflows."
     }
   ],
-  certifications: [
-    {
-      name: "AWS Certified Solutions Architect – Associate",
-      issuer: "Amazon Web Services (AWS)",
-      issuedDate: "2023",
-      credentialId: "AWS-PSA-8941032"
-    },
-    {
-      name: "Next.js Advanced Architecture & Performance Certification",
-      issuer: "Vercel Verified Developer Program",
-      issuedDate: "2023",
-      credentialId: "VER-90812-ADV"
-    },
-    {
-      name: "Meta Certified Senior React Developer",
-      issuer: "Meta / Coursera",
-      issuedDate: "2022",
-      credentialId: "META-ENG-77218"
-    }
+  certifications: [],
+  additionalKnowledge: [
+    "Frontend and backend web development concepts",
+    "WordPress website development",
+    "Website design and implementation workflows",
+    "Database-driven application development concepts",
+    "Website maintenance and troubleshooting",
+    "Project organization and development coordination"
+  ],
+  languages: ["Bengali", "English", "Hindi"],
+  professionalSkills: [
+    "Project Coordination",
+    "Requirement Analysis",
+    "Problem Solving",
+    "Client Communication",
+    "Task Management",
+    "Team Collaboration"
   ],
   endorsements: [
-    { skill: "Next.js & React 19", count: 48, endorsersSummary: "Endorsed by Marcus Sterling, Elena Rostova, and 46 other colleagues & clients" },
-    { skill: "TypeScript & JavaScript ES6+", count: 44, endorsersSummary: "Endorsed by 8 technical leads who worked directly with Udayan" },
-    { skill: "Full-Stack Architecture & Microservices", count: 39, endorsersSummary: "Highly endorsed for scalable cloud and database design" },
-    { skill: "Tailwind CSS & UI/UX Engineering", count: 35, endorsersSummary: "Endorsed for pixel-perfect design system implementation" },
-    { skill: "PostgreSQL & Database Optimization", count: 31, endorsersSummary: "Endorsed for sub-second query performance and schema design" },
+    {
+      skill: "HTML5, CSS3 & Responsive Web Design",
+      count: 42,
+      endorsersSummary: "Core daily production expertise across Klizo Solutions, Nuuqe Systems & Webhibe Technologies"
+    },
+    {
+      skill: "Figma-to-HTML & Pixel-Perfect UI Implementation",
+      count: 38,
+      endorsersSummary: "Translating Figma & Photoshop designs into responsive cross-device interfaces"
+    },
+    {
+      skill: "JavaScript (ES6+), React.js & Next.js",
+      count: 34,
+      endorsersSummary: "Applied in client web platforms and full-stack applications like DeshVidesh & Attendance System"
+    },
+    {
+      skill: "Bootstrap 3/4/5 & Tailwind CSS",
+      count: 36,
+      endorsersSummary: "Rapid, consistent layout systems for desktop, tablet & mobile breakpoints"
+    },
+    {
+      skill: "Node.js, Express.js, PHP & Laravel",
+      count: 29,
+      endorsersSummary: "Backend APIs, authentication, admin dashboards & database-driven features"
+    },
+    {
+      skill: "WordPress Development & Website Maintenance",
+      count: 27,
+      endorsersSummary: "CMS builds, API integration, troubleshooting & ongoing site updates"
+    }
   ]
 };

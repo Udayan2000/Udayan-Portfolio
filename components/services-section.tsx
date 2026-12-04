@@ -127,18 +127,6 @@ export function ServicesSection() {
                     </div>
                   </div>
 
-                  {/* "Best Suited For" Callout - Immediate Clarity for Non-Technical Clients */}
-                  {service.idealFor && (
-                    <div className="mb-4 p-2.5 rounded-[4px] bg-zinc-100/80 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-700/60">
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 block mb-0.5">
-                        🎯 Best Suited For:
-                      </span>
-                      <p className="text-xs text-zinc-700 dark:text-zinc-300 leading-relaxed font-medium">
-                        {service.idealFor}
-                      </p>
-                    </div>
-                  )}
-
                   {/* Description */}
                   <p className="text-xs text-zinc-600 dark:text-zinc-400 mb-5 leading-relaxed">
                     {service.description}

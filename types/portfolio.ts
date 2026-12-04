@@ -18,7 +18,7 @@ export interface Project {
 export interface Experience {
   id: string;
   role: string;
-  // company: string;
+  company?: string;
   companyUrl?: string;
   location: string;
   period: string;
@@ -79,12 +79,15 @@ export interface ProfileDossier {
     period: string;
     details: string;
   }[];
-  certifications: {
+  certifications?: {
     name: string;
     issuer: string;
     issuedDate: string;
     credentialId?: string;
   }[];
+  additionalKnowledge?: string[];
+  languages?: string[];
+  professionalSkills?: string[];
   endorsements: {
     skill: string;
     count: number;

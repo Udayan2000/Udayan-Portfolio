@@ -14,7 +14,7 @@ export function ExperienceSection() {
             Work History &amp; Proven Track Record
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-900 dark:text-zinc-100 tracking-tight">
-            4+ Years of <span className="text-gradient-cyan">Professional Web Developer &amp; Proven Delivery</span>
+            Professional <span className="text-gradient-cyan">Web Development Experience</span>
           </h2>
           <p className="text-base text-zinc-600 dark:text-zinc-300">
             A hands-on journey from frontend developer to autonomous full-stack engineer, trusted by founders, businesses, and agencies for turnkey web solutions.
@@ -79,9 +79,11 @@ export function ExperienceSection() {
                             {exp.type}
                           </span>
                         </div>
-                        {/* <p className="text-xs font-semibold text-[#06b6d4] mt-0.5">
-                          {exp.company}
-                        </p> */}
+                        {exp.company && (
+                          <p className="text-xs font-semibold text-[#06b6d4] mt-0.5">
+                            {exp.company}
+                          </p>
+                        )}
                       </div>
 
                       <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">

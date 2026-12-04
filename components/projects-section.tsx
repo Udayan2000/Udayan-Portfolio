@@ -10,10 +10,7 @@ const CATEGORIES = [
   'All',
   'Website Development',
   'Ecommerce Website',
-  'Wordpress',
   'App Development',
-  'Product',
-  'Agentic AI',
 ] as const;
 
 export function ProjectsSection() {
@@ -112,7 +109,7 @@ export function ProjectsSection() {
                 </div>
 
                 {/* Client Result & Business Outcome */}
-                <div className="p-3 rounded-[4px] bg-zinc-100/80 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 flex items-start gap-2 text-xs mb-2">
+                <div className="p-3 rounded-[4px] bg-zinc-100/80 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 flex items-start gap-2 text-xs mb-3">
                   <span className="text-emerald-500 font-bold shrink-0">
                     ✓ Result:
                   </span>
@@ -120,6 +117,19 @@ export function ProjectsSection() {
                     {project.outcome}
                   </span>
                 </div>
+
+                {project.techStack && project.techStack.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5 mb-2">
+                    {project.techStack.map((tech) => (
+                      <span
+                        key={tech}
+                        className="text-[10px] font-mono px-2 py-0.5 rounded-[4px] bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
 
               <div>
